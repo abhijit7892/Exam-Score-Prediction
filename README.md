@@ -33,7 +33,7 @@ File: `ml_student_scores_v1.csv`
 
 ## Library:
 
-NumPy , Pandas ,Scikit Learn.
+NumPy, Pandas, Matplotlib and Scikit Learn.
 
 ## Conclusion:
 This model should not be used to decide pass/fail, grades, or scholarships. It is only an estimate and can be wrong. It should only be used to find students who may need extra help.
