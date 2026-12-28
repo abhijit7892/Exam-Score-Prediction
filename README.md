@@ -29,7 +29,6 @@ File: `ml_student_scores_v1.csv`
 ## Results:
 
 - Mean Absolute Error: 5.42
- 
 - R2 Score: 0.69
 
 ## Library:
